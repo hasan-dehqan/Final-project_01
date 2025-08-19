@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: #0a490a;
+  display: flex;
+  justify-content: space-evenly;
+  color: white;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.menu {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.searchBox {
+  height: 2rem;
+  position: relative;
+  display: flex;
+}
+
+.searchBox img {
+  position: absolute;
+  left: 5px;
+  top: 3px;
+  height: 85%;
+}
+
+.searchBox select,
+.searchBox input {
+  height: 100%;
+  background: transparent;
+  color: inherit;
+  padding-inline: 1rem;
+  border: 1px solid white;
+}
+
+.searchBox select option {
+  color: black;
+}
+
+.operation {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.iconBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 3rem;
+  font-size: 0.5rem;
+}
+
+.iconBox img {
+  transform: scale(0.6);
+}
+
+/* banner styles  */
+
+.banner {
+  position: relative;
+  background-color: #ffc107;
+  padding: 3em 5rem;
+}
+
+.banner .badge {
+  background-color: #b4c8b1;
+  padding: 0.3em 1rem;
+  border-radius: 0.8rem;
+  font-size: 0.8rem;
+  color: #0a490a;
+}
+
+.title {
+  font-size: 5rem;
+  color: #0a490a;
+}
+
+.paragraphBanner {
+  width: 70%;
+  font-size: 1.5rem;
+  color: #0a490a;
+}
+
+.btnBanner {
+  font-size: 1rem;
+  padding: 0.3rem 1.5rem;
+  color: #0a490a;
+  border-radius: 0.5rem;
+  background-color: #b4c8b1;
+  font-weight: bolder;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  border: none;
+}
+.btnBanner img {
+  width: 0.5rem;
+}
+
+.dicount {
+  position: absolute;
+  text-align: center;
+  left: 0;
+  right: 0;
+  margin: auto;
+  top: 2rem;
+  display: inline-block;
+  width: 6rem;
+}
+
+.dicount strong {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  color: white;
+}
+
+.fruitsBanner {
+  width: 35%;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+.fruitsBanner img {
+  width: 100%;
+}
+
+::placeholder {
+  color: white;
+  text-align: center;
+}
+
+.w_75 {
+  width: 75%;
+}
+
+.w_100 {
+  width: 100%;
+}
+
+.mt_1 {
+  margin-top: 1rem;
+}
+
+.d_flex {
+  display: flex;
+}
+
+.gap_2 {
+  gap: 2rem;
+}
+
+.height_100 {
+  height: 100%;
+}
+
+.iconBox img {
+  height: 2rem;
+}
+
+.bg_aqua {
+  background-color: aqua;
+}
+
+.text_white {
+  color: white;
+}
